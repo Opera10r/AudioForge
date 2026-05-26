@@ -90,7 +90,7 @@ WAV, MP3, AIFF, FLAC, M4A, OGG, Opus, WMA, ALAC, CAF, AU
 ## Pricing
 
 - **Free**: 1 master per day
-- **Unlimited**: [$1/month](https://buy.stripe.com/PLACEHOLDER)
+- **Unlimited**: [$1/month](https://buy.stripe.com/9B66oGfDs29GdmM4vA2cg0e)
 
 To activate after purchase:
 
